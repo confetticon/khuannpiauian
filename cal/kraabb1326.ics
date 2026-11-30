@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aabb1326@concert-tracker
+DTSTAMP:20261201T110000Z
+DTSTART:20261202T110000Z
+DTEND:20261202T113000Z
+SUMMARY:🎫 一般販售｜2027 AnnoyingBox Concert 〈AnnoyingBox-Show vo
+ l.1 : First Impact〉
+LOCATION:Sogang Universtiy\, Mary Hall
+DESCRIPTION:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prod
+ Id=214435
+URL:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=21443
+ 5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：2027 AnnoyingBox Concert 〈AnnoyingBox-Sh
+ ow vol.1 : First Impact〉
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：2027 AnnoyingBox Concert 〈AnnoyingBox-Show vol
+ .1 : First Impact〉
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
