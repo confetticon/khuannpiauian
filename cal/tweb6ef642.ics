@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb6ef642@concert-tracker
+DTSTAMP:20261130T103000Z
+DTSTART:20261201T103000Z
+DTEND:20261201T110000Z
+SUMMARY:🎫 全面開賣｜次元巡航祭 聲優見面會 Vol.1 川口莉
+ 奈
+LOCATION:新光三越左營店 10F活動會館
+DESCRIPTION:https://kktix.com/events/kawaguchirinanight/registrations/new
+URL:https://kktix.com/events/kawaguchirinanight/registrations/new
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：次元巡航祭 聲優見面會 Vol.1 川
+ 口莉奈
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：次元巡航祭 聲優見面會 Vol.1 川口莉
+ 奈
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
