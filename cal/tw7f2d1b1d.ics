@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7f2d1b1d@concert-tracker
+DTSTAMP:20261129T160000Z
+DTSTART:20261130T160000Z
+DTEND:20261130T163000Z
+SUMMARY:🎫 全面開賣｜Chillin’Mother 聖誕金屬大戰｜醜毛衣
+ 特別企劃
+LOCATION:凝聚力展演空間 Cohesion Space
+DESCRIPTION:https://kktix.com/events/chillinmother/registrations/new
+URL:https://kktix.com/events/chillinmother/registrations/new
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：Chillin’Mother 聖誕金屬大戰｜醜
+ 毛衣特別企劃
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：Chillin’Mother 聖誕金屬大戰｜醜毛衣
+ 特別企劃
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
