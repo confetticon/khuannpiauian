@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:56f5b62c@concert-tracker
+DTSTAMP:20261202T040000Z
+DTSTART:20261203T040000Z
+DTEND:20261203T043000Z
+SUMMARY:🎫 全面開賣｜杜郢POLO&口袋音樂Pocket Music－去浪漫
+ 化deromanticize小專場「你才浪漫，你全家都浪漫」第二站
+ ：女巫店
+LOCATION:女巫店
+DESCRIPTION:https://ticketplus.com.tw/activity/c3ebef6d5474f8b45bf61af202cb
+ c0bf
+URL:https://ticketplus.com.tw/activity/c3ebef6d5474f8b45bf61af202cbc0bf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：杜郢POLO&口袋音樂Pocket Music－去
+ 浪漫化deromanticize小專場「你才浪漫，你全家都浪漫」第
+ 二站：女巫店
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：杜郢POLO&口袋音樂Pocket Music－去浪漫
+ 化deromanticize小專場「你才浪漫，你全家都浪漫」第二站
+ ：女巫店
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
