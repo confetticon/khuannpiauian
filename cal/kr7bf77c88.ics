@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7bf77c88@concert-tracker
+DTSTAMP:20261202T110000Z
+DTSTART:20261203T110000Z
+DTEND:20261203T113000Z
+SUMMARY:🎫 一般販售｜For:Rest LIVE : Woo Yerin Concert “snowdrop
+ ”
+LOCATION:For:Rest LIVE Kind Square
+DESCRIPTION:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prod
+ Id=214449
+URL:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=21444
+ 9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：For:Rest LIVE : Woo Yerin Concert “snowd
+ rop”
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：For:Rest LIVE : Woo Yerin Concert “snowdrop”
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
