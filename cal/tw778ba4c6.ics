@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:778ba4c6@concert-tracker
+DTSTAMP:20261130T100000Z
+DTSTART:20261201T100000Z
+DTEND:20261201T103000Z
+SUMMARY:🎫 全面開賣｜廿廿不忘－楊培安 20 週年演唱會
+LOCATION:Billboard Live TAIPEI
+DESCRIPTION:https://www.billboardlivetaipei.tw/tw/events/roger-yang-20th-an
+ niversary-live-2027
+URL:https://www.billboardlivetaipei.tw/tw/events/roger-yang-20th-anniversar
+ y-live-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：廿廿不忘－楊培安 20 週年演唱
+ 會
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：廿廿不忘－楊培安 20 週年演唱會
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
