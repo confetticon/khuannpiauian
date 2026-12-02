@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fdbf9704@concert-tracker
+DTSTAMP:20261204T030000Z
+DTSTART:20261205T030000Z
+DTEND:20261205T033000Z
+SUMMARY:🎫 全面開賣｜ATC Special Stage 土屋李央、和久井優 
+ 聲優見面會
+LOCATION:南港展覽館
+DESCRIPTION:https://kktix.com/events/kc53haj6/registrations/new
+URL:https://kktix.com/events/kc53haj6/registrations/new
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：ATC Special Stage 土屋李央、和久井
+ 優 聲優見面會
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：ATC Special Stage 土屋李央、和久井優 
+ 聲優見面會
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
