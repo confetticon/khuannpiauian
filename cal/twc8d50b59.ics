@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c8d50b59@concert-tracker
+DTSTAMP:20261204T030000Z
+DTSTART:20261205T030000Z
+DTEND:20261205T033000Z
+SUMMARY:🎫 全面開賣｜Hoshimachi Suisei Official Event《Pajama Party
+  Vol.2》
+LOCATION:台北國際會議中心 TICC
+DESCRIPTION:https://ticketplus.com.tw/activity/2d5bc6c3712675272e29a28a9cf9
+ 5091
+URL:https://ticketplus.com.tw/activity/2d5bc6c3712675272e29a28a9cf95091
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：Hoshimachi Suisei Official Event《Pajama 
+ Party Vol.2》
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：Hoshimachi Suisei Official Event《Pajama Party 
+ Vol.2》
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
