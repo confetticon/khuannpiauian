@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:111174f7@concert-tracker
+DTSTAMP:20261202T100000Z
+DTSTART:20261203T100000Z
+DTEND:20261203T103000Z
+SUMMARY:🎫 一般販售｜2026-27 이무진 전국투어 콘서트［겨
+ 울 인사 : From Winter］- 서울
+LOCATION:Yonsei University Grand Auditorium
+DESCRIPTION:https://world.nol.com/en/ticket/places/26001511/products/260172
+ 58
+URL:https://world.nol.com/en/ticket/places/26001511/products/26017258
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：2026-27 이무진 전국투어 콘서트
+ ［겨울 인사 : From Winter］- 서울
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：2026-27 이무진 전국투어 콘서트［겨
+ 울 인사 : From Winter］- 서울
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
