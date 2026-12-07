@@ -4,14 +4,14 @@ PRODID:-//concert-tracker//ZH-TW
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:41b27a8b@concert-tracker
-DTSTAMP:20261206T040000Z
-DTSTART:20261207T040000Z
-DTEND:20261207T043000Z
+UID:d32eb548@concert-tracker
+DTSTAMP:20261206T070000Z
+DTSTART:20261207T070000Z
+DTEND:20261207T073000Z
 SUMMARY:🎫 優先購｜2027大港開唱X國泰世華銀行
 LOCATION:
-DESCRIPTION:https://tixcraft.com/activity/game/27_megaport
-URL:https://tixcraft.com/activity/game/27_megaport
+DESCRIPTION:https://tixcraft.com/ticket/area/27_megaport/24351
+URL:https://tixcraft.com/ticket/area/27_megaport/24351
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:10 分鐘後開賣：2027大港開唱X國泰世華銀行
