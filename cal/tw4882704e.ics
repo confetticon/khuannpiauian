@@ -4,14 +4,14 @@ PRODID:-//concert-tracker//ZH-TW
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:a9203a51@concert-tracker
-DTSTAMP:20261206T030000Z
-DTSTART:20261207T030000Z
-DTEND:20261207T033000Z
+UID:4882704e@concert-tracker
+DTSTAMP:20261207T030000Z
+DTSTART:20261208T030000Z
+DTEND:20261208T033000Z
 SUMMARY:🎫 優先購｜Jang Wooyoung Concert in Taipei
 LOCATION:Zepp New Taipei
-DESCRIPTION:https://tixcraft.com/activity/game/27_wooyoung
-URL:https://tixcraft.com/activity/game/27_wooyoung
+DESCRIPTION:https://tixcraft.com/ticket/area/27_wooyoung/24600
+URL:https://tixcraft.com/ticket/area/27_wooyoung/24600
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:10 分鐘後開賣：Jang Wooyoung Concert in Taipei

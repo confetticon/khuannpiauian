@@ -10,8 +10,8 @@ DTSTART:20261209T030000Z
 DTEND:20261209T033000Z
 SUMMARY:🎫 全面開賣｜Jang Wooyoung Concert in Taipei
 LOCATION:Zepp New Taipei
-DESCRIPTION:https://tixcraft.com/activity/game/27_wooyoung
-URL:https://tixcraft.com/activity/game/27_wooyoung
+DESCRIPTION:https://tixcraft.com/ticket/area/27_wooyoung/24600
+URL:https://tixcraft.com/ticket/area/27_wooyoung/24600
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:10 分鐘後開賣：Jang Wooyoung Concert in Taipei
