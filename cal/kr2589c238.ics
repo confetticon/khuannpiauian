@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2589c238@concert-tracker
+DTSTAMP:20261215T110000Z
+DTSTART:20261216T110000Z
+DTEND:20261216T113000Z
+SUMMARY:🎫 一般販售｜Hathaw9y [Departure] Seoul
+LOCATION:KT&G Sangsangmadang Hongdae Live Hall
+DESCRIPTION:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prod
+ Id=214488
+URL:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=21448
+ 8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：Hathaw9y [Departure] Seoul
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：Hathaw9y [Departure] Seoul
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
