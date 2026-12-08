@@ -4,26 +4,24 @@ PRODID:-//concert-tracker//ZH-TW
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:3e0928d4@concert-tracker
+UID:f13eb8ec@concert-tracker
 DTSTAMP:20261209T110000Z
 DTSTART:20261210T110000Z
 DTEND:20261210T113000Z
-SUMMARY:🎫 一般販售｜장범준 겨울 공연 〈나의 정원〉 - 
- 세종
-LOCATION:Sejong Arts Center
+SUMMARY:🎫 一般販售｜JANGBEOMJUNE WINTER CONCERT 〈My Garden〉
+LOCATION:Sejong Culture and Arts Center
 DESCRIPTION:https://world.nol.com/en/ticket/places/26001538/products/260175
  65
 URL:https://world.nol.com/en/ticket/places/26001538/products/26017565
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:10 分鐘後開賣：장범준 겨울 공연 〈나의 정원
- 〉 - 세종
+DESCRIPTION:10 分鐘後開賣：JANGBEOMJUNE WINTER CONCERT 〈My Garden
+ 〉
 TRIGGER:-PT10M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:明天開賣：장범준 겨울 공연 〈나의 정원〉 - 
- 세종
+DESCRIPTION:明天開賣：JANGBEOMJUNE WINTER CONCERT 〈My Garden〉
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
