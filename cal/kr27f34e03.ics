@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:27f34e03@concert-tracker
+DTSTAMP:20261215T110000Z
+DTSTART:20261216T110000Z
+DTEND:20261216T113000Z
+SUMMARY:🎫 一般販售｜New Year of the Fire Sheep: 2027 Electron Sheep
+  Concert
+LOCATION:KT&G Sangsangmadang Hongdae Live Hall
+DESCRIPTION:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prod
+ Id=214498
+URL:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=21449
+ 8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：New Year of the Fire Sheep: 2027 Electron 
+ Sheep Concert
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：New Year of the Fire Sheep: 2027 Electron Sheep 
+ Concert
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
