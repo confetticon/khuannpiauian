@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:68025b38@concert-tracker
+DTSTAMP:20261213T050000Z
+DTSTART:20261214T050000Z
+DTEND:20261214T053000Z
+SUMMARY:🎫 一般販售｜DABDA X Danpyunsun & The Moments Ensemble 2027 
+ New Year Concert
+LOCATION:Vel.R
+DESCRIPTION:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prod
+ Id=214506
+URL:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=21450
+ 6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：DABDA X Danpyunsun & The Moments Ensemble 
+ 2027 New Year Concert
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：DABDA X Danpyunsun & The Moments Ensemble 2027 N
+ ew Year Concert
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
