@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:368c139d@concert-tracker
+DTSTAMP:20261210T040000Z
+DTSTART:20261211T040000Z
+DTEND:20261211T043000Z
+SUMMARY:🎫 全面開賣｜Frieren：Beyond Journey’s End Film Concert
+LOCATION:衛武營 歌劇院
+DESCRIPTION:https://ticket.ibon.com.tw/ActivityInfo/Details/40089
+URL:https://ticket.ibon.com.tw/ActivityInfo/Details/40089
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：Frieren：Beyond Journey’s End Film Conc
+ ert
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：Frieren：Beyond Journey’s End Film Concert
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
