@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cb8f03d1@concert-tracker
+DTSTAMP:20261213T090000Z
+DTSTART:20261214T090000Z
+DTEND:20261214T093000Z
+SUMMARY:🎫 一般販售｜imzoo Solo Concert 'You're Invited'
+LOCATION:KT&G Sangsangmadang Hongdae Live Hall
+DESCRIPTION:https://world.nol.com/en/ticket/places/26001070/products/260175
+ 15
+URL:https://world.nol.com/en/ticket/places/26001070/products/26017515
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：imzoo Solo Concert 'You're Invited'
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：imzoo Solo Concert 'You're Invited'
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
