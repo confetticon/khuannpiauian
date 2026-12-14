@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:87e2d919@concert-tracker
+DTSTAMP:20261215T110000Z
+DTSTART:20261216T110000Z
+DTEND:20261216T113000Z
+SUMMARY:🎫 一般販售｜For:Rest LIVE : SEOGI Solo Concert 〈SEOGI’s
+  Winter Forest\, Warmth〉
+LOCATION:Supsegwon Live Kind Square
+DESCRIPTION:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prod
+ Id=214519
+URL:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=21451
+ 9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：For:Rest LIVE : SEOGI Solo Concert 〈SEOG
+ I’s Winter Forest\, Warmth〉
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：For:Rest LIVE : SEOGI Solo Concert 〈SEOGI’s 
+ Winter Forest\, Warmth〉
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
