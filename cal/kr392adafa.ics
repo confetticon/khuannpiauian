@@ -4,12 +4,12 @@ PRODID:-//concert-tracker//ZH-TW
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:48aa46cb@concert-tracker
+UID:392adafa@concert-tracker
 DTSTAMP:20261216T080000Z
 DTSTART:20261217T080000Z
 DTEND:20261217T083000Z
-SUMMARY:🎫 一般販售｜Umamusume: Pretty Derby 7th EVENT WORLD TOUR 
- “THE STAGE” in SEOUL
+SUMMARY:🎫 一般販售｜Umamusume: Pretty Derby 7th EVENT WORLD TOUR TH
+ E STAGE in SEOUL
 LOCATION:Korea University Hwajeong Gymnasium
 DESCRIPTION:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prod
  Id=214503
@@ -18,13 +18,13 @@ URL:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=21450
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:10 分鐘後開賣：Umamusume: Pretty Derby 7th EVENT WORLD TO
- UR “THE STAGE” in SEOUL
+ UR THE STAGE in SEOUL
 TRIGGER:-PT10M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:明天開賣：Umamusume: Pretty Derby 7th EVENT WORLD TOUR “
- THE STAGE” in SEOUL
+DESCRIPTION:明天開賣：Umamusume: Pretty Derby 7th EVENT WORLD TOUR THE
+  STAGE in SEOUL
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
