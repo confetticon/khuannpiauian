@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8e19d293@concert-tracker
+DTSTAMP:20261215T090000Z
+DTSTART:20261216T090000Z
+DTEND:20261216T093000Z
+SUMMARY:🎫 一般販售｜Rolling Quartz × ChRocktikal 〈ONE LOUD NEW Y
+ EAR〉
+LOCATION:KT&G Sangsangmadang Hongdae Live Hall
+DESCRIPTION:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prod
+ Id=214527
+URL:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=21452
+ 7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：Rolling Quartz × ChRocktikal 〈ONE LOUD 
+ NEW YEAR〉
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：Rolling Quartz × ChRocktikal 〈ONE LOUD NEW YE
+ AR〉
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
