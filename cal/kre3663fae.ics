@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e3663fae@concert-tracker
+DTSTAMP:20261214T030000Z
+DTSTART:20261215T030000Z
+DTEND:20261215T033000Z
+SUMMARY:🎫 一般販售｜ForceBook Fanmeeting in Seoul ［Entry Ticket
+ ］
+LOCATION:Gabin Art Hall
+DESCRIPTION:https://world.nol.com/en/ticket/places/26001507/products/260177
+ 37
+URL:https://world.nol.com/en/ticket/places/26001507/products/26017737
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：ForceBook Fanmeeting in Seoul ［Entry Tic
+ ket］
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：ForceBook Fanmeeting in Seoul ［Entry Ticket］
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
