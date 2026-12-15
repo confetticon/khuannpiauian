@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:77d735fd@concert-tracker
+DTSTAMP:20261216T110000Z
+DTSTART:20261217T110000Z
+DTEND:20261217T113000Z
+SUMMARY:🎫 一般販售｜Ahn Dayoung Concert 〈카르마의 활이 여
+ 기 있다〉
+LOCATION:Vel.R
+DESCRIPTION:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prod
+ Id=214534
+URL:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=21453
+ 4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：Ahn Dayoung Concert 〈카르마의 활이
+  여기 있다〉
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：Ahn Dayoung Concert 〈카르마의 활이 여
+ 기 있다〉
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
