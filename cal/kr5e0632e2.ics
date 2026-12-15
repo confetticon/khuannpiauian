@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5e0632e2@concert-tracker
+DTSTAMP:20261221T110000Z
+DTSTART:20261222T110000Z
+DTEND:20261222T113000Z
+SUMMARY:🎫 一般販售｜HeMeets Solo Concert ‘HAPPY NEW DISCO’ : Ro
+ lling 32nd Anniversary Show
+LOCATION:Rolling Hall
+DESCRIPTION:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prod
+ Id=214530
+URL:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=21453
+ 0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：HeMeets Solo Concert ‘HAPPY NEW DISCO’
+  : Rolling 32nd Anniversary Show
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：HeMeets Solo Concert ‘HAPPY NEW DISCO’ : Rol
+ ling 32nd Anniversary Show
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
