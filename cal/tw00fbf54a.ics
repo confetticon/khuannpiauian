@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:00fbf54a@concert-tracker
+DTSTAMP:20261216T160000Z
+DTSTART:20261217T160000Z
+DTEND:20261217T163000Z
+SUMMARY:🎫 全面開賣｜水曜日のカンパネラ live in Taipei 2027
+LOCATION:Zepp New Taipei
+DESCRIPTION:https://kktix.com/events/wednesdaycampanella2027/registrations/
+ new
+URL:https://kktix.com/events/wednesdaycampanella2027/registrations/new
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：水曜日のカンパネラ live in Taipei
+  2027
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：水曜日のカンパネラ live in Taipei 2027
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
