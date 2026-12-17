@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a17806e7@concert-tracker
+DTSTAMP:20261221T110000Z
+DTSTART:20261222T110000Z
+DTEND:20261222T113000Z
+SUMMARY:🎫 一般販售｜DADADA CONCERT ‘Freddie Extended ver. The Mom
+ ent We Feel Alive’
+LOCATION:KT&G 상상마당 춘천/사운드홀
+DESCRIPTION:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prod
+ Id=214544
+URL:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=21454
+ 4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：DADADA CONCERT ‘Freddie Extended ver. Th
+ e Moment We Feel Alive’
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：DADADA CONCERT ‘Freddie Extended ver. The Mome
+ nt We Feel Alive’
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
