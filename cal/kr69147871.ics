@@ -4,23 +4,23 @@ PRODID:-//concert-tracker//ZH-TW
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:9f1e3807@concert-tracker
-DTSTAMP:20261217T010000Z
-DTSTART:20261218T010000Z
-DTEND:20261218T013000Z
-SUMMARY:🎫 粉絲俱樂部預售｜언더스코어스 첫 내한공연
+UID:69147871@concert-tracker
+DTSTAMP:20261220T010000Z
+DTSTART:20261221T010000Z
+DTEND:20261221T013000Z
+SUMMARY:🎫 一般販售｜underscores First Live in Seoul
 LOCATION:Musinsa Garage
 DESCRIPTION:https://world.nol.com/en/ticket/places/26001123/products/260178
  28
 URL:https://world.nol.com/en/ticket/places/26001123/products/26017828
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:10 分鐘後開賣：언더스코어스 첫 내한공연
+DESCRIPTION:10 分鐘後開賣：underscores First Live in Seoul
 TRIGGER:-PT10M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:明天開賣：언더스코어스 첫 내한공연
+DESCRIPTION:明天開賣：underscores First Live in Seoul
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
