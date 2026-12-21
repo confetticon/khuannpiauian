@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:06decd06@concert-tracker
+DTSTAMP:20261223T110000Z
+DTSTART:20261224T110000Z
+DTEND:20261224T113000Z
+SUMMARY:🎫 一般販售｜For:Rest LIVE : OHAH Solo Concert 〈Evening Pr
+ imrose〉
+LOCATION:Supsegwon Live Kind Square
+DESCRIPTION:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prod
+ Id=214555
+URL:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=21455
+ 5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：For:Rest LIVE : OHAH Solo Concert 〈Eveni
+ ng Primrose〉
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：For:Rest LIVE : OHAH Solo Concert 〈Evening Pri
+ mrose〉
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
