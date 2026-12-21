@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:af5a85bd@concert-tracker
+DTSTAMP:20261227T040000Z
+DTSTART:20261228T040000Z
+DTEND:20261228T043000Z
+SUMMARY:🎫 全面開賣｜Centimillimental Zepp Asia Tour 2027 in Taipei
+LOCATION:Zepp New Taipei
+DESCRIPTION:https://kktix.com/events/1e35568a/registrations/new
+URL:https://kktix.com/events/1e35568a/registrations/new
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：Centimillimental Zepp Asia Tour 2027 in Ta
+ ipei
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：Centimillimental Zepp Asia Tour 2027 in Taipei
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
