@@ -1,5 +1,2 @@
 # 關注藝人：一行一位（和「藝人分類」的 Keyword 一樣）。在網頁上按 ★ 再「同步」，或直接改這個檔案。
-Car, the garden
-JANNABI
-YOASOBI
-wave to earth
+
