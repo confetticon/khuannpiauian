@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:312c41e0@concert-tracker
+DTSTAMP:20261228T110000Z
+DTSTART:20261229T110000Z
+DTEND:20261229T113000Z
+SUMMARY:🎫 一般販售｜DECADENT Concert ‘M/M/R/S’ : Rolling 32nd A
+ nniversary Show
+LOCATION:Rolling Hall
+DESCRIPTION:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prod
+ Id=214562
+URL:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=21456
+ 2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：DECADENT Concert ‘M/M/R/S’ : Rolling 3
+ 2nd Anniversary Show
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：DECADENT Concert ‘M/M/R/S’ : Rolling 32nd An
+ niversary Show
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
