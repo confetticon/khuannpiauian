@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:842c7e26@concert-tracker
+DTSTAMP:20261229T110000Z
+DTSTART:20261230T110000Z
+DTEND:20261230T113000Z
+SUMMARY:🎫 一般販售｜CHOSNG LP Release Acoustic Live Concert [이를
+ 테면\, 사랑 : Say\, Love]
+LOCATION:Ton Studio
+DESCRIPTION:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prod
+ Id=214565
+URL:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=21456
+ 5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：CHOSNG LP Release Acoustic Live Concert [
+ 이를테면\, 사랑 : Say\, Love]
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：CHOSNG LP Release Acoustic Live Concert [이를
+ 테면\, 사랑 : Say\, Love]
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
