@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:807c3862@concert-tracker
+DTSTAMP:20261229T040000Z
+DTSTART:20261230T040000Z
+DTEND:20261230T043000Z
+SUMMARY:🎫 全面開賣｜henÿ 《 兜 The Tinÿ Things 》 小巡迴｜
+ 高雄
+LOCATION:海邊的卡夫卡-高流店
+DESCRIPTION:https://kktix.com/events/henykafka/registrations/new
+URL:https://kktix.com/events/henykafka/registrations/new
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：henÿ 《 兜 The Tinÿ Things 》 小巡
+ 迴｜高雄
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：henÿ 《 兜 The Tinÿ Things 》 小巡迴｜
+ 高雄
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
