@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:31f4586b@concert-tracker
+DTSTAMP:20270105T110000Z
+DTSTART:20270106T110000Z
+DTEND:20270106T113000Z
+SUMMARY:🎫 一般販售｜MONDAY PROJECT season 10 : Erøtic Wørms Exhib
+ itiøn solo concert [Worms’ Race]
+LOCATION:Salon Moonbow
+DESCRIPTION:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prod
+ Id=214581
+URL:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=21458
+ 1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：MONDAY PROJECT season 10 : Erøtic Wørms 
+ Exhibitiøn solo concert [Worms’ Race]
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：MONDAY PROJECT season 10 : Erøtic Wørms Exhibi
+ tiøn solo concert [Worms’ Race]
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
