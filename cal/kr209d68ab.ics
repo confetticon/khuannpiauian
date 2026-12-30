@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//concert-tracker//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:209d68ab@concert-tracker
+DTSTAMP:20270106T110000Z
+DTSTART:20270107T110000Z
+DTEND:20270107T113000Z
+SUMMARY:🎫 一般販售｜MONDAY PROJECT season 10 : Try Again [nib.archi
+ ve solo concert]
+LOCATION:Gurumare Theater
+DESCRIPTION:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prod
+ Id=214584
+URL:https://tkglobal.melon.com/performance/index.htm?langCd=EN&prodId=21458
+ 4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:10 分鐘後開賣：MONDAY PROJECT season 10 : Try Again [nib.
+ archive solo concert]
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:明天開賣：MONDAY PROJECT season 10 : Try Again [nib.archiv
+ e solo concert]
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
